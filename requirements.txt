@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain_community
+langchain_core
+chromadb
+sentence-transformers
+ragas
+pandas
+pydantic
+python-dotenv
+openai
